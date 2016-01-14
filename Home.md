@@ -5,6 +5,6 @@ InMoov is an open-source 3d printed robot with a humanoid shape. More info at [h
 
 ## Content of this wiki
 * Inventory, list of items and materials
-* Short manual for installation, in complement to what is already described in the website
+* Short manual for the assembly, as a complement to what is already described in the website
 * Documentation for the InMoov robot of the LARSEN team
 
